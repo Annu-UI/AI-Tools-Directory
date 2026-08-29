@@ -6,6 +6,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const tools = [
   {
+    name: "Agent QA",
+    icon: "🧪",
+    categories: ["development"],
+    pricing: "free",
+    description: "Natural-language regression testing for web, Android, and iOS. The package has no software fee; configured providers may charge.",
+    url: "https://github.com/vostride/agent-qa",
+    resourceUrl: "https://github.com/vostride/agent-qa#readme"
+  },
+  {
     name: "ChatGPT",
     icon: "🤖",
     categories: ["daily", "content", "study", "business"],
